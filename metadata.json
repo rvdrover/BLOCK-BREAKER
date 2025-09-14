@@ -1,0 +1,5 @@
+{
+  "name": "Block Breaker Game",
+  "description": "A classic block breaker arcade game built with React, TypeScript, and Tailwind CSS. Move the paddle with your mouse to bounce the ball and destroy all the bricks.",
+  "requestFramePermissions": []
+}
